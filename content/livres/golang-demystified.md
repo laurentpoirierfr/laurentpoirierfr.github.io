@@ -2,7 +2,7 @@
 title: Golang Demystified
 subtitle: Go dans son ensemble, le langage, ses outils et son évolution au fil des versions.
 weight: 10
-cover: images/golang-demystified.png
+cover: https://laurentpoirierfr.github.io/golang-demystified/couverture.svg
 read: https://laurentpoirierfr.github.io/golang-demystified/
 tags: [Go, langage, outillage]
 ---

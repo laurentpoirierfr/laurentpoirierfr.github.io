@@ -2,7 +2,7 @@
 title: Basic Knowledge
 subtitle: Les connaissances de base de la conception de systèmes IT, un chapitre à la fois.
 weight: 20
-cover: images/basic-knowledge.svg
+cover: https://laurentpoirierfr.github.io/basic-knowledge/couverture.svg
 read: https://laurentpoirierfr.github.io/basic-knowledge/
 tags: [conception, données, PostgreSQL, Go]
 ---
