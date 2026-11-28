@@ -1,0 +1,10 @@
+<article class="book-card">
+  <a class="cover" href="{{ .RelPermalink }}">
+    <img src="{{ .Params.cover | relURL }}" alt="Couverture de {{ .Title }}" loading="lazy" width="300" height="430">
+  </a>
+  <div class="book-body">
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <p class="subtitle">{{ .Params.subtitle }}</p>
+    {{ partial "book-links.html" . }}
+  </div>
+</article>

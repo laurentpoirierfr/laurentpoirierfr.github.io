@@ -1,0 +1,12 @@
+{{ define "main" }}
+<article class="book-page">
+  {{ with .Params.cover }}<img class="cover-large" src="{{ . | relURL }}" alt="Couverture de {{ $.Title }}" width="300" height="430">{{ end }}
+  <div class="prose">
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.subtitle }}<p class="subtitle">{{ . }}</p>{{ end }}
+    {{ if .Params.read }}{{ partial "book-links.html" . }}{{ end }}
+    {{ .Content }}
+    {{ with .Params.tags }}<p class="tags">{{ range . }}<span>{{ . }}</span>{{ end }}</p>{{ end }}
+  </div>
+</article>
+{{ end }}

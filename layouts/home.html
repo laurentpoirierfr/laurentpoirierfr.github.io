@@ -1,0 +1,12 @@
+{{ define "main" }}
+<section class="intro">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+</section>
+<section>
+  <h2>Livres</h2>
+  <div class="books">
+    {{ range (site.GetPage "/livres").Pages.ByWeight }}{{ partial "book-card.html" . }}{{ end }}
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,7 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+<div class="books">
+  {{ range .Pages.ByWeight }}{{ partial "book-card.html" . }}{{ end }}
+</div>
+{{ end }}

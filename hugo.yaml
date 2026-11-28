@@ -1,0 +1,28 @@
+baseURL: https://laurentpoirierfr.github.io/
+locale: fr-FR
+defaultContentLanguage: fr
+title: Laurent Poirier
+enableRobotsTXT: true
+disableKinds: [taxonomy, term]
+
+params:
+  description: Livres et travaux techniques de Laurent Poirier, en français.
+  github: https://github.com/laurentpoirierfr
+
+menus:
+  main:
+    - name: Livres
+      pageRef: /livres
+      weight: 10
+    - name: GitHub
+      url: https://github.com/laurentpoirierfr
+      weight: 20
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+
+outputs:
+  home: [html, rss]
+  section: [html]
