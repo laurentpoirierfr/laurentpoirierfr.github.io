@@ -4,7 +4,6 @@ subtitle: Les connaissances de base de la conception de systèmes IT, un chapitr
 weight: 10
 cover: images/basic-knowledge.svg
 read: https://laurentpoirierfr.github.io/basic-knowledge/
-repo: https://github.com/laurentpoirierfr/basic-knowledge
 tags: [conception, données, PostgreSQL, Go]
 ---
 

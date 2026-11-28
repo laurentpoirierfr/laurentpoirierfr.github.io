@@ -14,8 +14,7 @@ make build   # génère public/
 
 Créer `content/livres/<nom>.md` avec, dans l'en-tête : `title`, `subtitle`,
 `weight` (ordre d'affichage), `cover` (image dans `static/images/`), `read`
-(URL du livre en ligne), `repo`, et facultativement `downloads` (liste de
-`name` et `url`) et `tags`.
+(URL du livre en ligne) et facultativement `tags`.
 
 ## Publication
 
