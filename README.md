@@ -13,7 +13,7 @@ make build   # génère public/
 ## Ajouter un livre
 
 Créer `content/livres/<nom>.md` avec, dans l'en-tête : `title`, `subtitle`,
-`weight` (ordre d'affichage), `cover` (image dans `static/images/`), `read`
+`weight` (ordre d'affichage), `cover` (URL de la couverture, servie par le site du livre), `read`
 (URL du livre en ligne) et facultativement `tags`.
 
 ## Publication
