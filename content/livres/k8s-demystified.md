@@ -1,5 +1,5 @@
 ---
-title: k8s demystified
+title: K8s Demystified
 subtitle: Kubernetes expliqué aux collègues qui n'en ont jamais fait, du pourquoi au comment.
 weight: 30
 cover: https://laurentpoirierfr.github.io/k8s-demystified/couverture.svg
