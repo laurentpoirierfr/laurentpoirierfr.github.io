@@ -1,0 +1,22 @@
+{{/* Les livres groupés par rubrique, dans l'ordre de params.rubriques
+     (hugo.yaml). Un livre dont la rubrique n'y figure pas va dans
+     « Autres livres », pour ne jamais disparaître de la page. */}}
+{{ $livres := (site.GetPage "/livres").Pages.ByWeight }}
+{{ $connues := slice }}
+{{ range site.Params.rubriques }}
+  {{ $rubrique := . }}
+  {{ $connues = $connues | append $rubrique.id }}
+  {{ with where $livres "Params.rubrique" $rubrique.id }}
+  <section class="rubrique" id="{{ $rubrique.id }}">
+    <h2>{{ $rubrique.titre }}</h2>
+    {{ with $rubrique.description }}<p class="rubrique-description">{{ . }}</p>{{ end }}
+    <div class="books">{{ range . }}{{ partial "book-card.html" . }}{{ end }}</div>
+  </section>
+  {{ end }}
+{{ end }}
+{{ with where $livres "Params.rubrique" "not in" $connues }}
+<section class="rubrique" id="autres">
+  <h2>Autres livres</h2>
+  <div class="books">{{ range . }}{{ partial "book-card.html" . }}{{ end }}</div>
+</section>
+{{ end }}

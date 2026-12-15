@@ -5,6 +5,7 @@
   <div class="book-body">
     <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
     <p class="subtitle">{{ .Params.subtitle }}</p>
+    {{ partial "statut.html" . }}
     {{ partial "book-links.html" . }}
   </div>
 </article>

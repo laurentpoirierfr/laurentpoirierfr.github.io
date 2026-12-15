@@ -63,6 +63,16 @@ h3 a:hover { color: var(--accent); }
 }
 .book-body .subtitle { font-size: 1rem; }
 
+/* Rubriques : un titre, une phrase, puis les livres de la rubrique. */
+.rubrique h2 { margin-bottom: 0.3rem; }
+.rubrique-description { margin: 0 0 1.25rem; color: var(--muted); font-family: var(--sans); font-size: 0.95rem; }
+.statut {
+  display: inline-block; margin: 0 0 0.6rem; padding: 0.1rem 0.55rem; border-radius: 999px;
+  font-family: var(--sans); font-size: 0.75rem; letter-spacing: 0.02em;
+  color: #8a4b00; background: #fdecc8;
+}
+@media (prefers-color-scheme: dark) { .statut { color: #fbbf24; background: #3d2c0a; } }
+
 .links { display: flex; flex-wrap: wrap; gap: 0.5rem; font-family: var(--sans); font-size: 0.85rem; }
 .button {
   display: inline-block; padding: 0.35rem 0.75rem; border: 1px solid var(--line); border-radius: 4px;

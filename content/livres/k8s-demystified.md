@@ -1,7 +1,8 @@
 ---
 title: K8s Demystified
 subtitle: Kubernetes expliqué aux collègues qui n'en ont jamais fait, du pourquoi au comment.
-weight: 30
+rubrique: infrastructure
+weight: 10
 cover: https://laurentpoirierfr.github.io/k8s-demystified/couverture.svg
 read: https://laurentpoirierfr.github.io/k8s-demystified/
 tags: [Kubernetes, conteneurs, GitOps, Go]

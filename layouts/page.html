@@ -4,6 +4,7 @@
   <div class="prose">
     <h1>{{ .Title }}</h1>
     {{ with .Params.subtitle }}<p class="subtitle">{{ . }}</p>{{ end }}
+    {{ partial "statut.html" . }}
     {{ if .Params.read }}{{ partial "book-links.html" . }}{{ end }}
     {{ .Content }}
     {{ with .Params.tags }}<p class="tags">{{ range . }}<span>{{ . }}</span>{{ end }}</p>{{ end }}

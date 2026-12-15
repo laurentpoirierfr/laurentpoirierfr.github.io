@@ -8,6 +8,19 @@ disableKinds: [taxonomy, term]
 params:
   description: Livres et travaux techniques de Laurent Poirier, en français.
   github: https://github.com/laurentpoirierfr
+  # Rubriques de la page d'accueil et de la page Livres, dans l'ordre
+  # d'affichage. Chaque livre choisit la sienne par « rubrique: » dans son
+  # en-tête ; « weight » ordonne les livres dans la rubrique.
+  rubriques:
+    - id: langages
+      titre: Langages
+      description: Un langage en entier, sa syntaxe, ses outils, sa bibliothèque et son évolution.
+    - id: conception
+      titre: Conception de systèmes
+      description: Les notions qui ne dépendent pas d'un langage, démontrées sur une vraie base.
+    - id: infrastructure
+      titre: Infrastructure et exploitation
+      description: Déployer, faire tourner et observer les applications.
 
 menus:
   main:
