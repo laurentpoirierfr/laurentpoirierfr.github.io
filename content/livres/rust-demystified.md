@@ -3,7 +3,6 @@ title: Rust Demystified
 subtitle: Rust dans son ensemble, le langage, ses outils et son évolution, de la 1.0 à la 1.100.
 rubrique: langages
 weight: 20
-statut: en-cours
 cover: https://laurentpoirierfr.github.io/rust-demystified/couverture.svg
 read: https://laurentpoirierfr.github.io/rust-demystified/
 tags: [Rust, langage, outillage]
@@ -23,5 +22,6 @@ compile, ou par le message du compilateur qui le refuse.
 - **L'évolution de Rust** : les éditions 2015, 2018, 2021 et 2024.
 - **Approfondissements** : API web, accès aux données, architecture,
   observabilité, performance, WebAssembly.
-
-Le livre est en cours de rédaction : les chapitres paraissent au fil de l'eau.
+- **Exercices corrigés** : trois exercices par chapitre du langage et de la
+  bibliothèque, avec leurs solutions testées.
+- **Annexes** : un aide-mémoire et un glossaire français-anglais.
