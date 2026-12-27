@@ -3,7 +3,6 @@ title: DDD Demystified
 subtitle: Le Domain-Driven Design par une démarche complète, de l'atelier Event Storming au déploiement dans Kubernetes.
 rubrique: conception
 weight: 20
-statut: en-cours
 cover: https://laurentpoirierfr.github.io/ddd-demystified/couverture.svg
 read: https://laurentpoirierfr.github.io/ddd-demystified/
 tags: [DDD, Event Storming, Go, React, Kubernetes]
@@ -24,4 +23,6 @@ puis on la déploie.
 - **Sécuriser** : authentification OpenID Connect, autorisations métier,
   traçabilité des décisions, données personnelles.
 - **Déployer** : images, Kubernetes, sécurité du cluster, observabilité et
-  livraison continue.
+  livraison continue, reprise après sinistre, maillage de services, GitOps.
+- **Annexes** : glossaires du DDD et de l'assurance, aide-mémoire, et la
+  mire de connexion Keycloak aux couleurs de l'application.
