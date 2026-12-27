@@ -22,3 +22,10 @@ en cours de rédaction, `cover` (URL de la couverture, servie par le site du liv
 
 Chaque push sur `main` déclenche `.github/workflows/pages.yml`, qui construit
 le site et le déploie sur GitHub Pages. Le développement se fait sur `develop`.
+
+## Soutenir
+
+Les livres sont gratuits. Pour offrir un café à l'auteur :
+<https://buymeacoffee.com/laurentpoirierfr>.
+
+<a href="https://buymeacoffee.com/laurentpoirierfr"><img src="static/soutenir/bmc_qr.png" alt="QR code vers buymeacoffee.com/laurentpoirierfr" width="160"></a>

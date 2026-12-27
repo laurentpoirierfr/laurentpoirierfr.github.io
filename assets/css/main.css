@@ -87,6 +87,15 @@ h3 a:hover { color: var(--accent); }
 .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; font-family: var(--sans); font-size: 0.8rem; }
 .tags span { padding: 0.1rem 0.55rem; border-radius: 999px; background: var(--line); color: var(--muted); }
 
+/* Soutenir l'auteur : QR code et bouton, en bas de l'accueil. */
+.soutien {
+  display: grid; grid-template-columns: 140px 1fr; gap: 1.5rem; align-items: center;
+  margin-top: 3rem; padding: 1.25rem; border: 1px solid var(--line); border-radius: 6px;
+}
+.soutien h2 { margin: 0 0 0.4rem; }
+.soutien p { margin: 0 0 0.75rem; }
+.soutien img { width: 140px; height: 140px; border-radius: 4px; background: #fff; padding: 4px; }
+
 .site-footer { margin-top: 4rem; padding: 1.5rem 0; border-top: 1px solid var(--line); color: var(--muted); font-family: var(--sans); font-size: 0.85rem; }
 .site-footer a { color: inherit; }
 
@@ -95,4 +104,5 @@ h3 a:hover { color: var(--accent); }
   .book-card { grid-template-columns: 6rem 1fr; padding: 1rem; }
   .book-page { grid-template-columns: 1fr; }
   .cover-large { max-width: 12rem; }
+  .soutien { grid-template-columns: 1fr; justify-items: center; text-align: center; }
 }
